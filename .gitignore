@@ -1,0 +1,46 @@
+# ------------------------
+# Jupyter Notebook ignores
+# ------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# ------------------------
+# Python cache files
+# ------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ------------------------
+# System files
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# Virtual environment
+# ------------------------
+env/
+venv/
+.venv/
+
+# ------------------------
+# Data backups or exports
+# ------------------------
+*.zip
+*.tar.gz
+*.csv.zip
+
+# ------------------------
+# Logs
+# ------------------------
+*.log
+
+# ------------------------
+# Temporary files
+# ------------------------
+*.tmp
+*.temp
+
+
