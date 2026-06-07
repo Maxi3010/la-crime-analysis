@@ -1,84 +1,67 @@
-# 🚔 Los Angeles Crime Analysis — Data Exploration Project
+# Los Angeles Crime Analysis
 
-This project analyzes crime incidents in Los Angeles using a modified LAPD dataset.  
-The goal is to identify crime patterns, hotspots, and victim demographics so police resources can be allocated more effectively.  
-The analysis includes temporal crime patterns, night crime locations, and victim age distribution.
+A small data exploration project analyzing crime incidents in Los Angeles with Python and a Jupyter notebook. The goal is to practice data cleaning, exploratory analysis, and clear communication of findings from a public-safety dataset.
 
----
+## Project Status
 
-## 🧰 Tech Stack
+This is a learning project. It is useful for showing basic data-analysis workflow, but it should be presented as an exploratory notebook rather than a production analytics system.
 
-**Languages & Libraries**  
-- Python  
-- pandas  
-- numpy  
-- matplotlib  
-- seaborn  
+## Tech Stack
 
-**Tools**  
-- Jupyter Notebook  
-- GitHub Workspace / VS Code  
-- Git  
+- Python
+- pandas
+- numpy
+- matplotlib
+- seaborn
+- Jupyter Notebook
 
----
+## Features
 
-## ✨ Features
+- Loads and inspects a modified LAPD crime dataset
+- Cleans time and victim-age fields
+- Identifies the hour with the highest crime frequency
+- Finds the area with the most night crimes from 10 PM to 3:59 AM
+- Groups victims into age ranges and calculates distributions
+- Documents the process in a notebook
 
-✔ Extracts the hour with the highest crime frequency  
-✔ Identifies the area with the most night crimes (10 PM – 3:59 AM)  
-✔ Groups victims into 7 age ranges and calculates the distribution  
-✔ Performs EDA on the LAPD crime dataset  
-✔ Cleans and preprocesses crime time and age fields  
-✔ Includes interpretable summaries for each insight  
+## Key Results
 
----
+- Peak crime hour: 12 (noon)
+- Night crime hotspot: Central
+- Victim age groups analyzed: 0-17, 18-25, 26-34, 35-44, 45-54, 55-64, and 65+
 
-## 🔍 The Process
+## Project Structure
 
-1. **Load and inspect the dataset**  
-   Checked column types, missing values, overall structure, and samples.
+```text
+.
+|-- la-crime-analysis/
+|   `-- data/
+|       `-- notebooks/
+|           `-- analysis.ipynb
+|-- requirements.txt
+`-- README.md
+```
 
-2. **Clean & transform the data**  
-   - Converted “TIME OCC” (HHMM) to an hour column  
-   - Removed invalid age entries (0 or negative values)  
-   - Created age bins for victims  
+## How to Run
 
-3. **Analyze crime patterns**  
-   - Counted crime frequency per hour  
-   - Identified the top night-crime area  
-   - Calculated victim age group distribution  
-
-4. **Results Computed**  
-   - **Peak crime hour:** 12 (noon)  
-   - **Night crime hotspot:** Central  
-   - **Victim age distribution:**  
-     - 0–17: 4,528  
-     - 18–25: 28,291  
-     - 26–34: 47,470  
-     - 35–44: 42,157  
-     - 45–54: 28,353  
-     - 55–64: 20,169  
-     - 65+: 14,747  
-
-5. **Organized the project**  
-   Created clean structure: notebook, CSV, requirements, README, gitignore.
-
----
-
-## 🧠 What I Learned
-
-- How to clean and transform time-based fields  
-- How to perform categorical analysis (e.g., areas, age groups)  
-- Using `value_counts()` and `idxmax()` for quick insights  
-- How to structure a reproducible data project in GitHub  
-- How to make clean visualizations and summaries  
-- Better understanding of temporal crime patterns and urban crime behavior  
-
----
-
-## ▶️ How to Run This Project
-
-### 1. Clone the repository  
 ```bash
-git clone https://github.com/<your-username>/la-crime-analysis.git
+git clone https://github.com/Maxi3010/la-crime-analysis.git
 cd la-crime-analysis
+python -m venv .venv
+python -m pip install -r requirements.txt
+jupyter notebook
+```
+
+Open `la-crime-analysis/data/notebooks/analysis.ipynb` and run the notebook cells.
+
+## Learning Focus
+
+- Cleaning and transforming time-based fields
+- Filtering invalid values before analysis
+- Using `value_counts()` and `idxmax()` for quick insights
+- Creating simple visual summaries
+- Structuring a small reproducible data project
+
+## License
+
+No license file has been added yet.
