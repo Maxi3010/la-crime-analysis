@@ -1,5 +1,7 @@
 # 🚔 Los Angeles Crime Analysis — Data Exploration Project
 
+**English** · [Deutsch](README.de.md)
+
 This project analyzes crime incidents in Los Angeles using a modified LAPD dataset.  
 The goal is to identify crime patterns, hotspots, and victim demographics so police resources can be allocated more effectively.  
 The analysis includes temporal crime patterns, night crime locations, and victim age distribution.
@@ -80,5 +82,6 @@ The analysis includes temporal crime patterns, night crime locations, and victim
 
 ### 1. Clone the repository  
 ```bash
-git clone https://github.com/<your-username>/la-crime-analysis.git
+git clone https://github.com/Maxi3010/la-crime-analysis.git
 cd la-crime-analysis
+```
